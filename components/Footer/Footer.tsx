@@ -8,12 +8,12 @@ export default function Footer() {
         <p>© {new Date().getFullYear()} NoteHub. All rights reserved.</p>
         <div className={css.wrap}>
           <p>
-            Developer: <span className={css.nameD}>Dmytro Serhiienko</span>
+            Developer: <span className={css.nameD}>Alexander Adintsov</span>
           </p>
           <p>
             Contact me:
             <Link
-              href="https://github.com/dmytro-serhiienko"
+              href="https://github.com/Bashmachok1982"
               target="_blank"
               className={css.github}
             >

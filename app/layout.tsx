@@ -36,14 +36,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <TanStackProvider>
-        <body>
+      <body suppressHydrationWarning>
+        <TanStackProvider>
           <Header />
           <main className="page-content">{children}</main>
           {modal}
           <Footer />
-        </body>
-      </TanStackProvider>
+        </TanStackProvider>
+      </body>
     </html>
   );
 }
